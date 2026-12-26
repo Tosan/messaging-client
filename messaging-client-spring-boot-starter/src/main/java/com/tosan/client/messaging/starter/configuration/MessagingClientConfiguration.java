@@ -39,6 +39,9 @@ public class MessagingClientConfiguration {
         securedParameters.add(Constants.AUTHORIZATION_SECURE_PARAM);
         securedParameters.add(Constants.PROXY_AUTHORIZATION_SECURE_PARAM);
         securedParameters.add(new SecureParameter("message", MaskType.COMPLETE));
+        securedParameters.add(new SecureParameter("Api-Key", MaskType.COMPLETE));
+        securedParameters.add(new SecureParameter("apiKey", MaskType.COMPLETE));
+        securedParameters.add(new SecureParameter("api-key", MaskType.COMPLETE));
         return new SecureParametersConfig(securedParameters);
     }
 

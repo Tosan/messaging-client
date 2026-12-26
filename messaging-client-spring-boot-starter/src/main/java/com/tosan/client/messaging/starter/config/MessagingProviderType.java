@@ -6,5 +6,6 @@ package com.tosan.client.messaging.starter.config;
  */
 public enum MessagingProviderType {
     KAVE_NEGAR,
-    ARMAGHAN_NEGAR
+    ARMAGHAN_NEGAR,
+    FARAZ_SMS
 }
