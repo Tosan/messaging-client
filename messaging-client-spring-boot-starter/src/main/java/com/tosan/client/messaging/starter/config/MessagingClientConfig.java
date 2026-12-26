@@ -19,4 +19,7 @@ public class MessagingClientConfig extends HttpClientProperties {
 
     @NestedConfigurationProperty
     private ArmaghanNegarClientConfig armaghanNegar;
+
+    @NestedConfigurationProperty
+    private FarazSmsClientConfig farazSms;
 }
